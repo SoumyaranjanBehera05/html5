@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>table</title>
+</head>
+
+<body>
+    <!-- <table border="1" cellpadding="20px" cellspacing="10px">
+        <tr>
+            <th>Serial no</th>
+            <th>Home</th>
+            <th>About</th>
+        </tr>
+        <tr>
+            <td>1</td>
+            <td>Abhinash</td>
+            <td>Cricketer</td>
+        </tr>
+        <tr>
+            <td>2</td>
+            <td>Abhaya</td>
+            <td>Football player</td>
+        </tr>
+    </table> -->
+    <!-- <table border="1" cellpadding="20px" cellspacing="10px">
+        <tr>
+            <td>1</td>
+            <td>2</td>
+            <td>3</td>
+        </tr>
+        <tr>
+            <td>4</td>
+            <td>5</td>
+            <td>6</td>
+        </tr>
+        <tr>
+            <td>7</td>
+            <td>8</td>
+            <td>9</td>
+        </tr>
+    </table> -->
+
+    <h3>table</h3>
+    <hr>
+    <table border="1" cellpadding="20px" cellspacing="10px" style="background-color: blueviolet;">
+        <tr style="background-color: rgb(26, 103, 151);color: blue;">
+            <th style="background-color: rgb(21, 85, 131);color: blue;">FirstName</th>
+            <th style="background-color: rgb(63, 108, 112);color: blue;">LastName</th>
+            <th style="background-color: rgb(25, 111, 122);color: blue;">Age</th>
+        </tr>
+        <tr>
+            <td style="background-color: rgb(208, 208, 27);color: blue;">Priya</td>
+            <td style="background-color: rgb(62, 62, 9);color: blue;">Sharma</td>
+            <td style="background-color: rgba(208, 208, 27, 0.555);color: blue;">16</td>
+        </tr>
+        <tr style="background-color: rgb(208, 208, 27);color: blue;">
+            <td>Arshdeep</td>
+            <td>Singh</td>
+            <td>23</td>
+        </tr>
+        <tr>
+            <td style="background-color: rgb(18, 67, 9);color: blue;">Sam</td>
+            <td style="background-color: rgb(34, 122, 24);color: blue;">Curron</td>
+            <td style="background-color: rgb(72, 125, 75);color: blue;">32</td>
+        </tr>
+    </table>
+    <hr>
+    <h3>colspan</h3>
+    <hr>
+    <table border="1" cellpadding="20px" cellspacing="20px">
+        <tr>
+            <td colspan="2">1</td>
+            <td>2</td>
+            <td>3</td>
+            <!-- <td>4</td> -->
+        </tr>
+        <tr>
+            <td>5</td>
+            <td>6</td>
+            <td>7</td>
+            <td>8</td>
+        </tr>
+        <tr>
+            <td>9</td>
+            <td colspan="3">10</td>
+            <!-- <td>11</td>
+            <td>12</td> -->
+        </tr>
+        <tr>
+            <td>13</td>
+            <td>14</td>
+            <td colspan="2">15</td>
+            <!-- <td>16</td> -->
+        </tr>
+
+    </table>
+    <hr>
+    <h3>rowspan</h3>
+    <hr>
+    <table border="1" cellpadding="20px" cellspacing="20px">
+        <colgroup>
+            <col style="background-color: lightsalmon;">
+            <col>
+            <col style="background-color: lightskyblue;">
+            <col style="background-color: rgb(8, 87, 137);">
+        </colgroup>
+        <caption>Number</caption>
+        <tr>
+            <td>1</td>
+            <td>2</td>
+            <td rowspan="4">3</td>
+            <td>4</td>
+        </tr>
+        <tr>
+            <td rowspan="3">5</td>
+            <td>6</td>
+            <td>7</td>
+            <!-- <td >8</td> -->
+        </tr>
+        <tr>
+            <td>9</td>
+            <td rowspan="2">10</td>
+            <!-- <td>11</td> -->
+            <!-- <td>12</td> -->
+        </tr>
+        <tr>
+            <td>13</td>
+            <!-- <td>14</td> -->
+            <!-- <td >15</td> -->
+            <!-- <td>16</td> -->
+        </tr>
+
+    </table>
+</body>
+
+</html>

@@ -1,0 +1,36 @@
+Q- How web works
+1- What is Browser
+2- What is Server
+3- What is driver
+4- What is http
+5- What is IP address
+6- What is https
+7- What is internet
+8- What is webpage
+9- what is website
+10- What is web Application
+11- What is www
+12- What is html
+13- Difference between programming language and markup language
+14- What is the difference between html and xml
+15- What is tag
+16- Types of tag
+17- What is element
+18- Difference between tag and element
+19- What is attribute
+20- What is SEO
+21- What is the use of meta tag
+22- What is DOCTYPE html
+21- What are the Formatting tag
+22- Difference between ul and li
+
+
+form-
+input-
+	type
+	placeholder
+	name
+select
+option
+datalist
+label
